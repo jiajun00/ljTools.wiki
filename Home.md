@@ -2,7 +2,7 @@ Welcome to the ljTools wiki!
 ## 使用方法
 
 ### 日期类型
-获取年月日
+* 获取年月日
 
 &emsp; 方法：getNowDate(type)
 
